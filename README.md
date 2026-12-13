@@ -1,10 +1,10 @@
 # ruby-timetable-solver
 
-[![CI](https://github.com/neubauerlukas207-cell/ruby-timetable-solver/actions/workflows/ci.yml/badge.svg)](https://github.com/neubauerlukas207-cell/ruby-timetable-solver/actions/workflows/ci.yml)
+[![CI](https://github.com/naubii/ruby-timetable-solver/actions/workflows/ci.yml/badge.svg)](https://github.com/naubii/ruby-timetable-solver/actions/workflows/ci.yml)
 
 Generátor školního rozvrhu v Ruby bez běhových závislostí. Rozvrh řeší jako **úlohu s omezujícími podmínkami (CSP)**: **backtracking s MRV a forward checkingem** najde rozvrh bez kolizí, **simulované žíhání** ho pak vylepší podle měkkých omezení (díry, přetížené dny, přání učitelů).
 
-**Živá ukázka HTML exportu:** https://neubauerlukas207-cell.github.io/ruby-timetable-solver/ (generuje ji CI z [`examples/school.yml`](examples/school.yml))
+**Živá ukázka HTML exportu:** https://naubii.github.io/ruby-timetable-solver/ (generuje ji CI z [`examples/school.yml`](examples/school.yml))
 
 ```
 $ bin/timetable solve examples/school.yml --seed 42 --html rozvrh.html
